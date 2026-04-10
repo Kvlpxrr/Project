@@ -1,0 +1,67 @@
+// scss/_certificates.scss
+
+.certificates {
+    padding: 80px 0;
+    background: linear-gradient(180deg, var(--color-bg-light) 0%, #FFFFFF 100%);
+
+    &__grid {
+        @include grid(repeat(5, 1fr), 32px);
+
+        @include media(lg) {
+            @include grid(repeat(3, 1fr), 24px);
+        }
+
+        @include media(md) {
+            @include grid(repeat(2, 1fr), 20px);
+        }
+
+        @include media(sm) {
+            @include grid(1fr, 16px);
+        }
+    }
+
+    &__item {
+        text-align: center;
+        padding: 32px 20px;
+        background: var(--color-white);
+        border-radius: var(--border-radius-lg);
+        box-shadow: var(--shadow-card);
+        @include transition(all, 0.4s);
+
+        &:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-md);
+        }
+    }
+
+    &__badge {
+        width: 80px;
+        height: 80px;
+        margin: 0 auto 16px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #EBF5FF 0%, #E8E8FF 100%);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 2px;
+
+        i {
+            font-size: 24px;
+            color: #3182CE;
+        }
+
+        span {
+            font-size: 14px;
+            font-weight: 800;
+            color: #2B6CB0;
+        }
+    }
+
+    &__label {
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--color-gray);
+        line-height: 1.4;
+    }
+}

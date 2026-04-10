@@ -1,0 +1,37 @@
+
+
+.partners {
+    background: var(--color-black);
+    padding: 48px 0;
+    overflow: hidden;
+
+    &__grid {
+        @include flex(row, space-between, center, 40px);
+        flex-wrap: wrap;
+
+        @include media(md) {
+            justify-content: center;
+            gap: 32px;
+        }
+    }
+
+    &__item {
+        color: var(--color-white);
+        font-size: 18px;
+        font-weight: 700;
+        opacity: 0.6;
+        @include transition(all, 0.3s);
+        white-space: nowrap;
+        cursor: pointer;
+        letter-spacing: 0.5px;
+
+        &:hover {
+            opacity: 1;
+            transform: scale(1.05);
+        }
+
+        @include media(md) {
+            font-size: 15px;
+        }
+    }
+}

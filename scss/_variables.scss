@@ -1,0 +1,54 @@
+
+
+// ==================== ЦВЕТА ====================
+:root {
+    // Основные цвета
+    --color-primary: #E53E3E; // Красный основной
+    --color-primary-dark: #C53030; // Тёмно-красный
+    --color-primary-light: #FC8181; // Светло-красный
+
+    // Нейтральные цвета
+    --color-black: #1A1A1A;
+    --color-dark: #2D2D2D;
+    --color-gray: #6B7280;
+    --color-gray-light: #9CA3AF;
+    --color-white: #FFFFFF;
+    --color-bg-light: #F7F7F7;
+
+    // Градиенты
+    --gradient-red: linear-gradient(135deg, #E53E3E 0%, #C53030 100%);
+    --gradient-dark: linear-gradient(180deg, #1A1A1A 0%, #2D2D2D 100%);
+    --gradient-hero: linear-gradient(90deg, #1A1A1A 0%, #E53E3E 100%);
+
+    // Тени
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+    --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.12);
+    --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.16);
+    --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.06);
+
+    // Шрифты
+    --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+    // Размеры
+    --container-max: 1200px;
+    --container-padding: 24px;
+    --header-height: 80px;
+    --border-radius: 8px;
+    --border-radius-lg: 16px;
+
+    // Транзишены
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+    --transition-slow: 0.5s ease;
+}
+
+// ==================== BREAKPOINTS ====================
+$breakpoint-xl: 1920px;
+$breakpoint-lg: 1024px;
+$breakpoint-md: 768px;
+$breakpoint-sm: 320px;
+
+// ==================== Z-INDEX ====================
+$z-header: 1000;
+$z-modal: 2000;
+$z-dropdown: 900;

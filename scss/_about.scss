@@ -1,0 +1,86 @@
+
+
+.about {
+    padding: 100px 0;
+
+    &__container {
+        @include container;
+        @include flex(row, space-between, flex-start);
+        gap: 60px;
+
+        @include media(md) {
+            flex-direction: column;
+            gap: 32px;
+        }
+    }
+
+    &__left {
+        flex-shrink: 0;
+    }
+
+    &__title {
+        font-size: clamp(36px, 4vw, 56px);
+        font-weight: 900;
+        line-height: 1.1;
+        color: var(--color-black);
+    }
+
+    &__right {
+        flex: 1;
+        max-width: 600px;
+    }
+
+    &__subtitle {
+        font-size: 20px;
+        font-weight: 600;
+        color: var(--color-black);
+        margin-bottom: 16px;
+        line-height: 1.4;
+    }
+
+    &__text {
+        font-size: 15px;
+        color: var(--color-gray);
+        line-height: 1.8;
+        margin-bottom: 32px;
+    }
+
+    &__stats {
+        @include flex(row, flex-start, flex-end, 40px);
+
+        @include media(md) {
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+    }
+
+    &__stat {
+        text-align: center;
+
+        @include media(md) {
+            min-width: 120px;
+        }
+    }
+
+    &__stat-number {
+        font-size: 40px;
+        font-weight: 800;
+        color: var(--color-black);
+        line-height: 1;
+    }
+
+    &__stat-plus {
+        font-size: 40px;
+        font-weight: 800;
+        color: var(--color-primary);
+        line-height: 1;
+    }
+
+    &__stat-label {
+        display: block;
+        font-size: 14px;
+        color: var(--color-gray);
+        margin-top: 8px;
+        font-weight: 500;
+    }
+}
