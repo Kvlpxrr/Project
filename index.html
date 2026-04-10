@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NIXXSOL — Bridging the gap between ideas and reality</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script type="module" crossorigin src="/Project/assets/main-CaVKYkhb.js"></script>
+  <link rel="stylesheet" crossorigin href="/Project/assets/main-BLpUjC09.css">
+</head>
+
+<body>
+
+<header class="header" id="header">
+  <div class="container header__container">
+    <a href="#" class="header__logo">
+      <img src="data:image/png;base64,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" alt="NIXXSOL Logo" style="height: 48px; width: auto;">
+    </a>
+
+    <nav class="header__nav" id="mainNav">
+      <a href="#about" class="header__nav-link">About</a>
+      <a href="#services" class="header__nav-link">IT Services <span class="header__nav-dot"></span></a>
+      <a href="#portfolio" class="header__nav-link">Portfolio</a>
+      <a href="#booking" class="header__nav-btn">Contact Us</a>
+    </nav>
+
+    <button class="header__burger" id="burgerBtn" aria-label="Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+
+  <!--затемнения фона-->
+  <div class="header__overlay" id="headerOverlay"></div>
+</header>
+  <!--  HERO  -->
+  <section class="hero" id="hero">
+    <div class="container hero__container">
+      <div class="hero__content">
+        <h1 class="hero__title">
+          Bridging the<br>
+          gap between<br>
+          ideas and<br>
+          <span class="hero__title--red">reality</span>
+        </h1>
+      </div>
+      <div class="hero__illustration">
+        <img src="/Project/assets/hero-illustration-DmaJUVSX.png" alt="NIXXSOL Services" class="hero__img">
+      </div>
+    </div>
+  </section>
+  <!--  ABOUT  -->
+  <section class="about" id="about">
+    <div class="container about__container">
+      <div class="about__left">
+        <h2 class="about__title">About<br>Company</h2>
+      </div>
+      <div class="about__right">
+        <p class="about__subtitle">Lorem ipsum dolor sit amet consectetur.<br>Vestibulum nascetur vitae sapien</p>
+        <p class="about__text">Mattis ornare tincidunt tempus mattis mi vel auctor ipsum venenatis. Tellus nunc
+          scelerisque dictum sagittis euismod urna egestas quam. In ornare nisl leo odio magna.</p>
+        <div class="about__stats">
+          <div class="about__stat">
+            <span class="about__stat-number" data-target="100">0</span><span class="about__stat-plus">+</span>
+            <span class="about__stat-label">Happy Clients</span>
+          </div>
+          <div class="about__stat">
+            <span class="about__stat-number" data-target="5">0</span><span class="about__stat-plus">+</span>
+            <span class="about__stat-label">Years in business</span>
+          </div>
+          <div class="about__stat">
+            <span class="about__stat-number" data-target="50">0</span><span class="about__stat-plus">+</span>
+            <span class="about__stat-label">Total Memebers</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!---- SERVICES -->
+  <section class="services" id="services">
+    <div class="container services__container">
+      <h2 class="services__title">Services</h2>
+      <div class="services__grid">
+        <div class="services__card">
+          <i class="fas fa-flask services__card-icon"></i>
+          <h3 class="services__card-title">Branding Design</h3>
+          <p class="services__card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+        <div class="services__card">
+          <i class="fas fa-flask services__card-icon"></i>
+          <h3 class="services__card-title">Web Development</h3>
+          <p class="services__card-text">Nulla tincidunt sed mi posuere in amet turpis nunc, nisl.</p>
+        </div>
+        <div class="services__card">
+          <i class="fas fa-flask services__card-icon"></i>
+          <h3 class="services__card-title">Mobile Apps</h3>
+          <p class="services__card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+        <div class="services__card">
+          <i class="fas fa-flask services__card-icon"></i>
+          <h3 class="services__card-title">UI/UX Design</h3>
+          <p class="services__card-text">Nulla tincidunt sed mi posuere in amet turpis nunc, nisl.</p>
+        </div>
+        <div class="services__card">
+          <i class="fas fa-flask services__card-icon"></i>
+          <h3 class="services__card-title">Consulting</h3>
+          <p class="services__card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+        <div class="services__card">
+          <i class="fas fa-flask services__card-icon"></i>
+          <h3 class="services__card-title">Marketing</h3>
+          <p class="services__card-text">Nulla tincidunt sed mi posuere in amet turpis nunc, nisl.</p>
+        </div>
+        <div class="services__card">
+          <i class="fas fa-flask services__card-icon"></i>
+          <h3 class="services__card-title">Support</h3>
+          <p class="services__card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+        <div class="services__card">
+          <i class="fas fa-flask services__card-icon"></i>
+          <h3 class="services__card-title">Security</h3>
+          <p class="services__card-text">Nulla tincidunt sed mi posuere in amet turpis nunc, nisl.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- PORTFOLIO  -->
+<section class="portfolio" id="portfolio">
+  <div class="container portfolio__container">
+    <!-- Заголовок -->
+    <div class="portfolio__left">
+      <h2 class="portfolio__title">Portfolio</h2>
+    </div>
+    <!-- Карусель с 2 фото -->
+    <div class="portfolio__right">
+      <div class="portfolio__carousel-wrapper">
+        <div class="portfolio__carousel">
+          <!-- Фото 1 -->
+          <div class="portfolio__slide active">
+            <img src="/Project/assets/games4-D7U70lYf.webp" alt="Games Project" class="portfolio__img">
+            <div class="portfolio__overlay">
+              <span class="portfolio__category">Games</span>
+              <a href="#" class="portfolio__link">See all games <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+          <!-- Фото 2 -->
+          <div class="portfolio__slide">
+            <img src="/Project/assets/games2-MdLHPvvD.webp" alt="Mobile Apps Project" class="portfolio__img">
+            <div class="portfolio__overlay">
+              <span class="portfolio__category">Mobile Apps</span>
+              <a href="#" class="portfolio__link">See all apps <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio__nav">
+          <button class="portfolio__nav-btn" id="portfolioPrev">
+            <i class="fas fa-chevron-left"></i>
+          </button>
+          <button class="portfolio__nav-btn" id="portfolioNext">
+            <i class="fas fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+  <!--  PARTNERS -->
+  <section class="partners">
+    <div class="container">
+      <div class="partners__grid">
+        <div class="partners__logo">
+          <img src="/Project/assets/mentor-ByA-0ROr.png" alt="MentorCity">
+        </div>
+        <div class="partners__logo">
+          <img src="/Project/assets/hstay--Z69RExr.png" alt="H-stay">
+        </div>
+        <div class="partners__logo">
+          <img src="/Project/assets/subway-uQrYATNR.png" alt="SUBWAY">
+        </div>
+        <div class="partners__logo">
+          <img src="/Project/assets/homevisit-CM-WEJde.png" alt="HomeVisit">
+        </div>
+      </div>
+    </div>
+  </section>
+<!-- TESTIMONIALS  -->
+<section class="testimonials" id="testimonials">
+  <div class="container testimonials__container">
+    <!--  Заголовок, текст, кнопка -->
+    <div class="testimonials__left">
+      <h2 class="testimonials__title">Testimonials</h2>
+      <p class="testimonials__subtitle">Lorem ipsum dolor sit amet consectetur. Nunc viverra faucibus praesent elementum
+        commodo.</p>
+      <a href="#" class="testimonials__btn">Explore More <i class="fas fa-chevron-right"></i></a>
+    </div>
+          <!-- Adam Smith -->
+    <div class="testimonials__right">
+      <div class="testimonials__carousel">
+        <div class="testimonials__card active">
+          <div class="testimonials__card-top">
+            <img src="/Project/assets/men1-48PQ-llu.png" alt="Adam Smith" class="testimonials__avatar">
+            <div>
+              <h4 class="testimonials__card-name">Adam Smith</h4>
+              <span class="testimonials__card-role">CEO, Tech Corp</span>
+            </div>
+          </div>
+          <p class="testimonials__card-text">"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Imperdiet proin
+            ut urna sit. Varius sed euismod at est, commodo sociis dolor. Elit, suspendisse leo id in eu ut arcu,
+            malesuada. Nibh suspendisse mauris amet, facilisi. Elit, suspendisse leo id in eu ut arcu, malesuada. Nibh
+            suspendisse mauris amet, facilisi Nibh suspendisse mauris amet, facilisi. Elit, suspendisse leo id in eu ut
+            arcu."</p>
+        </div>
+        <!-- Maria Johnson -->
+        <div class="testimonials__card">
+          <div class="testimonials__card-top">
+            <img src="/Project/assets/women-BFOou5XA.png" alt="Maria Johnson" class="testimonials__avatar">
+            <div>
+              <h4 class="testimonials__card-name">Maria Johnson</h4>
+              <span class="testimonials__card-role">CTO, Digital Agency</span>
+            </div>
+          </div>
+          <p class="testimonials__card-text">"Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium
+            doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto
+            beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut
+            fugit."</p>
+        </div>
+
+        <!--- John Doe -->
+        <div class="testimonials__card">
+          <div class="testimonials__card-top">
+            <img src="/Project/assets/men-DKwbE23G.png" alt="John Doe" class="testimonials__avatar">
+            <div>
+              <h4 class="testimonials__card-name">John Doe</h4>
+              <span class="testimonials__card-role">Founder, Startup Inc</span>
+            </div>
+          </div>
+          <p class="testimonials__card-text">"Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+            aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum
+            dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident."</p>
+        </div>
+      </div>
+
+      <!-- Стрелки навигации -->
+      <div class="testimonials__nav">
+        <button class="testimonials__nav-btn" id="testimonialsPrev">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="testimonials__nav-btn" id="testimonialsNext">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+  <!--  BOOKING  -->
+  <section class="booking" id="booking">
+    <div class="booking__bg-gradient"></div>
+    <div class="container booking__container">
+      <div class="booking__left">
+        <span class="booking__label">Book a Meeting</span>
+        <h2 class="booking__title">Book a meeting<br>with us</h2>
+        <p class="booking__text">Mattis ornare tincidunt tempus mattis mi vel auctor ipsum venenatis. Tellus nunc
+          scelerisque dictum sagittis euismod urna egestas quam. In ornare nisl leo odio magna.</p>
+      </div>
+      <div class="booking__right">
+        <form class="booking__form" id="bookingForm">
+          <input type="text" class="booking__input" placeholder="Name" required>
+          <input type="email" class="booking__input" placeholder="Email" required>
+          <input type="tel" class="booking__input" placeholder="Phone (Optional)">
+          <textarea class="booking__textarea" placeholder="Tell us about the project" rows="3"></textarea>
+          <button type="submit" class="booking__submit">Submit</button>
+        </form>
+      </div>
+    </div>
+  </section>
+  <!-- CERTIFICATES -->
+  <section class="certificates" id="certificates">
+    <div class="container">
+      <div class="certificates__grid">
+        <div class="certificates__item">
+          <div class="certificates__badge">
+            <img src="/Project/assets/is13-CZv4kaWc.png" alt="ISO" class="certificates__badge-img">
+          </div>
+        </div>
+        <div class="certificates__item">
+          <div class="certificates__badge">
+            <img src="/Project/assets/pseb-By5fFYyl.png" alt="PSEB" class="certificates__badge-img">
+          </div>
+        </div>
+        <div class="certificates__item">
+          <div class="certificates__badge">
+            <img src="/Project/assets/posha-DlpF5sNm.png" alt="Pasha" class="certificates__badge-img">
+          </div>
+        </div>
+        <div class="certificates__item">
+          <div class="certificates__badge">
+            <img src="/Project/assets/secp-BnLasooX.png" alt="SECP" class="certificates__badge-img">
+          </div>
+        </div>
+        <div class="certificates__item">
+          <div class="certificates__badge">
+            <img src="/Project/assets/is13-CZv4kaWc.png" alt="SECP" class="certificates__badge-img">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="container footer__top-container">
+        <img src="data:image/png;base64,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" alt="NIXXSOL"
+          style="height: 36px; width: auto; filter: brightness(0) invert(1);">
+        <nav class="footer__nav">
+          <a href="#about" class="footer__nav-link">About</a>
+          <a href="#services" class="footer__nav-link">Services</a>
+          <a href="#portfolio" class="footer__nav-link">Portfolio</a>
+          <a href="#booking" class="footer__nav-link">Contact us</a>
+        </nav>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-container">
+        <div class="footer__contacts">
+          <div class="footer__contact-item">
+            <i class="fas fa-phone-alt"></i>
+            <!-- Телефон ведёт на 404 -->
+            <a href="404.html" class="footer__phone">+92 300 1234567</a>
+          </div>
+          <div class="footer__contact-item">
+            <i class="fas fa-envelope"></i>
+            <!-- Email открывает Gmail -->
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=info@nixxsol.com" target="_blank" class="footer__email">
+              <span class="footer__email-label">Email us at:</span>
+              <span class="footer__email-text">info@nixxsol.com</span>
+            </a>
+          </div>
+          <div class="footer__contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Lorem ipsum dolor sit amet consectetur. Dui libero lectus pulvinar mattis a.</span>
+          </div>
+        </div>
+
+        <div class="footer__subscribe">
+          <h4 class="footer__subscribe-title">Stay in Connection</h4>
+          <form class="footer__subscribe-form" id="subscribeForm">
+            <input type="email" class="footer__subscribe-input" placeholder="Email Address" required>
+            <button type="submit" class="footer__subscribe-btn">Contact Us</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__copyright">
+      <div class="container footer__copyright-container">
+        <p>&copy; 2022 Nixxsol All Rights Reserved.</p>
+        <div class="footer__socials">
+          <a href="404.html" class="footer__social-link" target="_blank" aria-label="Facebook">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="404.html" class="footer__social-link" target="_blank" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="404.html" class="footer__social-link" target="_blank" aria-label="Twitter">
+            <i class="fab fa-twitter"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!--  MODAL  -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal-window">
+      <button class="modal-close" id="modalClose">
+        <i class="fas fa-times"></i>
+      </button>
+      <div class="modal-icon-circle">
+        <i class="fas fa-check"></i>
+      </div>
+      <h3 class="modal-title">Thank You!</h3>
+      <p class="modal-text">Thank you for sending your request. We will contact you shortly to confirm the details.</p>
+      <button class="modal-ok-btn" id="modalOkBtn">OK</button>
+    </div>
+  </div>
+</body>
+</html>
