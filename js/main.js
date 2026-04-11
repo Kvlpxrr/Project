@@ -1,14 +1,12 @@
 import { ScrollManager } from './modules/scroll.js';
 import { FormManager } from './modules/form.js';
 import { GalleryManager } from './modules/gallery.js';
-// Раскомментируй строку ниже, если у тебя есть файл api.js
-// import { ApiManager } from './modules/api.js';
 
 document.addEventListener('DOMContentLoaded', () => {
   new ScrollManager();
   new FormManager();
   new GalleryManager();
-  // new ApiManager().init(); // Раскомментируй, если используешь API
+  
   
   initMobileMenu();
   initFadeAnimations();
